@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Adly Khalil Ibrahim Lawendy - ASP.NET Core Full-Stack Developer. Specialized in C#, ASP.NET Core, EF Core, RESTful APIs, and SQL Server." />
+    <meta name="keywords"
+        content="ASP.NET Core Developer, Full-Stack Developer, C#, Entity Framework Core, SQL Server, Web API, RESTful APIs, Cairo, Egypt, Portfolio, Adly Khalil" />
+    <meta name="author" content="Adly Khalil Ibrahim Lawendy" />
+    <title>Adly Khalil | ASP.NET Core Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>AL<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <div class="hero-glow2"></div>
+
+        <div class="hero-container">
+            <!-- LEFT: Content -->
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for Work
+                </div>
+
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Adly Khalil</span>
+                </h1>
+
+                <div class="hero-subtitle-wrap">
+                    <span class="hero-subtitle-static">I engineer&nbsp;</span>
+                    <span class="hero-typed" id="typedText"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+
+                <p class="hero-description">
+                    Junior ASP.NET Core Full-Stack Developer based in Cairo, Egypt. Passionate about building robust web applications, high-performance RESTful APIs, and scalable database architectures using C#, ASP.NET Core, EF Core, and modern front-end technologies.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+
+                <div class="hero-socials">
+                    <!-- Phone -->
+                    <a href="tel:01212878573" class="social-link" aria-label="Phone: 01212878573">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                        </svg>
+                    </a>
+                    <!-- Email -->
+                    <a href="mailto:adlykhalil417@gmail.com" class="social-link" aria-label="Email: adlykhalil417@gmail.com">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                    </a>
+                    <!-- GitHub -->
+                    <a href="https://github.com/adlykhalil417-design" class="social-link" aria-label="GitHub Profile" target="_blank"
+                        rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                        </svg>
+                    </a>
+                    <!-- Certificate Drive -->
+                    <a href="https://drive.google.com/drive/folders/1ISUTRIvCSHEhjOg9hgv-V1Hq9qIJYB7W" class="social-link" aria-label="Certificates" target="_blank"
+                        rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="8" r="6" />
+                            <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT: Tech Stack Mockup -->
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="app-ui">
+                                <div class="app-header">
+                                    <div class="app-avatar" style="background-image: url('assets/images/profile.jpg'); background-size: cover; background-position: top center; border: 2px solid var(--primary-light);"></div>
+                                    <div class="app-title-lines">
+                                        <div class="line-block w-60" style="background: var(--primary-light);"></div>
+                                        <div class="line-block w-40 small"></div>
+                                    </div>
+                                </div>
+                                <div class="accent-card">
+                                    <div class="card-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="22" height="22">
+                                            <polyline points="16 18 22 12 16 6"></polyline>
+                                            <polyline points="8 6 2 12 8 18"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="card-lines">
+                                        <div style="font-size: 0.72rem; color: #fff; font-weight: 700; font-family: monospace;">[ApiController]</div>
+                                        <div style="font-size: 0.65rem; color: rgba(255,255,255,0.85); font-family: monospace;">api/v1/gym-management</div>
+                                    </div>
+                                </div>
+                                <div class="app-grid">
+                                    <div class="grid-item" style="padding: 10px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+                                        <span style="font-size: 0.7rem; font-weight: 700; color: #a78bfa;">PL Layer</span>
+                                        <span style="font-size: 0.6rem; color: var(--text-3);">MVC / Razor</span>
+                                    </div>
+                                    <div class="grid-item" style="padding: 10px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+                                        <span style="font-size: 0.7rem; font-weight: 700; color: #34d399;">BLL Layer</span>
+                                        <span style="font-size: 0.6rem; color: var(--text-3);">Business Logic</span>
+                                    </div>
+                                    <div class="grid-item" style="padding: 10px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+                                        <span style="font-size: 0.7rem; font-weight: 700; color: #38bdf8;">DAL Layer</span>
+                                        <span style="font-size: 0.6rem; color: var(--text-3);">Repository / UoW</span>
+                                    </div>
+                                    <div class="grid-item" style="padding: 10px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+                                        <span style="font-size: 0.7rem; font-weight: 700; color: #f472b6;">Database</span>
+                                        <span style="font-size: 0.6rem; color: var(--text-3);">SQL Server</span>
+                                    </div>
+                                </div>
+                                <div class="app-bar">
+                                    <div class="bar-dot active"></div>
+                                    <div class="bar-dot"></div>
+                                    <div class="bar-dot"></div>
+                                    <div class="bar-dot"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Float badges -->
+                    <div class="dotnet-badge float-badge">
+                        <svg viewBox="0 0 24 24" width="15" height="15" fill="#a78bfa">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        </svg>
+                        ASP.NET Core 8
+                    </div>
+                    <div class="csharp-badge float-badge">
+                        <span style="font-weight: 800; color: #a78bfa; font-size: 0.8rem; font-family: monospace;">C#</span>
+                        C# &amp; OOP
+                    </div>
+                    <div class="sql-badge float-badge">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#38bdf8" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                        SQL Server
+                    </div>
+                    <div class="ef-badge float-badge">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#34d399" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                        EF Core &amp; LINQ
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section section-alt" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">01 &mdash; About Me</span>
+                <h2 class="section-title">Driven by <span class="highlight">Clean Architecture</span> &amp; Performance</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-wrap reveal">
+                    <div class="about-img-frame">
+                        <div class="about-img-placeholder photo">
+                            <img src="assets/images/profile.jpg" alt="Adly Khalil Ibrahim Lawendy" class="profile-photo" />
+                        </div>
+                        <div class="about-img-accent"></div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Full-Stack Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">180+</span>
+                            <span class="stat-label">Route Academy Hrs</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">2026</span>
+                            <span class="stat-label">Minia Univ. B.Sc.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <p class="about-text">
+                        I'm a Junior <strong>ASP.NET Core Full-Stack Developer</strong> based in Cairo, Egypt. Experienced in developing full-stack web applications, RESTful APIs, and normalized database schemas with C#, ASP.NET Core, Entity Framework Core, and SQL Server.
+                    </p>
+                    <p class="about-text">
+                        Currently completing my <strong>Bachelor's Degree in Information Systems</strong> at <strong>Minia University – Faculty of Computers and Information (2022 &ndash; 2026)</strong>. My engineering practices emphasize <strong>3-tier layered architecture (PL, BLL, DAL)</strong>, <strong>Repository &amp; Unit of Work patterns</strong>, and secure <strong>Role-Based Access Control (RBAC)</strong> using ASP.NET Core Identity with lockout protection.
+                    </p>
+
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <span class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                                        fill="#a78bfa" />
+                                </svg>
+                            </span>
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Cairo, Egypt</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+                                    <path
+                                        d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                                        fill="#a78bfa" />
+                                </svg>
+                            </span>
+                            <span class="info-label">Email</span>
+                            <span class="info-value"><a
+                                    href="mailto:adlykhalil417@gmail.com">adlykhalil417@gmail.com</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+                                    <path
+                                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                                        fill="#a78bfa" />
+                                </svg>
+                            </span>
+                            <span class="info-label">Phone</span>
+                            <span class="info-value"><a href="tel:01212878573">01212878573</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+                                    <circle cx="12" cy="12" r="3" fill="#34d399" />
+                                    <circle cx="12" cy="12" r="6" stroke="#34d399" stroke-width="1.5" fill="none" />
+                                </svg>
+                            </span>
+                            <span class="info-label">Status</span>
+                            <span class="info-value available">Open to Opportunities</span>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="https://drive.google.com/drive/folders/1ISUTRIvCSHEhjOg9hgv-V1Hq9qIJYB7W"
+                            target="_blank" rel="noopener" class="btn btn-primary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="8" r="6" />
+                                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                            </svg>
+                            View Certificates
+                        </a>
+                        <a href="https://github.com/adlykhalil417-design" target="_blank" rel="noopener"
+                            class="btn btn-outline">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                            GitHub Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">02 &mdash; Skills</span>
+                <h2 class="section-title">My <span class="highlight">Tech Stack</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <div class="skill-icon">💻</div>
+                    <h3 class="skill-name">C# &amp; OOP</h3>
+                    <p class="skill-desc">Strong OOP principles, LINQ queries, asynchronous programming, clean code, and SOLID design.</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">⚡</div>
+                    <h3 class="skill-name">ASP.NET Core &amp; MVC</h3>
+                    <p class="skill-desc">High-performance full-stack web applications, Razor views, controllers, middleware, and Identity RBAC.</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🔗</div>
+                    <h3 class="skill-name">Entity Framework Core</h3>
+                    <p class="skill-desc">Code-First migrations, DbContext design, LINQ optimization, Repository and Unit of Work patterns.</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🗄️</div>
+                    <h3 class="skill-name">SQL Server &amp; Database</h3>
+                    <p class="skill-desc">Relational database normalization, complex SQL queries, stored procedures, indexing, and data integrity.</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🌐</div>
+                    <h3 class="skill-name">RESTful APIs &amp; Swagger</h3>
+                    <p class="skill-desc">Scalable Web APIs, interactive Swagger/OpenAPI documentation, Postman testing, and session handling.</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🎨</div>
+                    <h3 class="skill-name">Front-End &amp; Responsive UI</h3>
+                    <p class="skill-desc">Clean, responsive interfaces crafted with HTML5, CSS3, modern Bootstrap 5, JavaScript (ES6), and jQuery.</p>
+                </div>
+            </div>
+
+            <div class="tools-section reveal">
+                <h3 class="tools-title">Tools, Technologies &amp; Methodologies</h3>
+                <div class="tools-list">
+                    <span class="tool-tag">C#</span>
+                    <span class="tool-tag">ASP.NET Core 8</span>
+                    <span class="tool-tag">ASP.NET Core MVC</span>
+                    <span class="tool-tag">EF Core</span>
+                    <span class="tool-tag">SQL Server</span>
+                    <span class="tool-tag">RESTful APIs</span>
+                    <span class="tool-tag">LINQ</span>
+                    <span class="tool-tag">3-Tier Architecture</span>
+                    <span class="tool-tag">Repository Pattern</span>
+                    <span class="tool-tag">Unit of Work</span>
+                    <span class="tool-tag">ASP.NET Core Identity</span>
+                    <span class="tool-tag">Swagger</span>
+                    <span class="tool-tag">Bootstrap 5</span>
+                    <span class="tool-tag">JavaScript (ES6)</span>
+                    <span class="tool-tag">jQuery</span>
+                    <span class="tool-tag">Postman</span>
+                    <span class="tool-tag">Visual Studio</span>
+                    <span class="tool-tag">Visual Studio Code</span>
+                    <span class="tool-tag">IIS Deployment</span>
+                    <span class="tool-tag">Git &amp; GitHub</span>
+                    <span class="tool-tag">Python &amp; TensorFlow (AI)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">03 &mdash; Projects</span>
+                <h2 class="section-title">Featured <span class="highlight">Work</span></h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Cards injected here via practes.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">04 &mdash; Experience</span>
+                <h2 class="section-title">My <span class="highlight">Journey</span></h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Route Academy -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="tl-header-left">
+                                <div class="tl-logo">
+                                    <img src="assets/images/route.png" alt="Route Academy Logo" />
+                                </div>
+                                <h3 class="tl-title">ASP.NET Core Backend Development &mdash; 180 Hours</h3>
+                            </div>
+                            <span class="tl-date">02/2026 &ndash; 10/2026</span>
+                        </div>
+                        <p class="tl-company">Route Academy &middot; Intensive Professional Training</p>
+                        <ul class="tl-list">
+                            <li>Completed 180 intensive hours of backend engineering using C#, ASP.NET Core 8 MVC, and SQL Server.</li>
+                            <li>Architected scalable 3-tier structures (PL, BLL, DAL) applying Repository and Unit of Work patterns.</li>
+                            <li>Implemented Role-Based Access Control (RBAC) &amp; ASP.NET Core Identity authentication with lockout protection.</li>
+                            <li>Built end-to-end web applications with custom image streaming, booking management, and session handling.</li>
+                        </ul>
+                        <div class="tl-tags">
+                            <span class="tool-tag">ASP.NET Core 8</span>
+                            <span class="tool-tag">C#</span>
+                            <span class="tool-tag">SQL Server</span>
+                            <span class="tool-tag">EF Core</span>
+                            <span class="tool-tag">Repository Pattern</span>
+                            <span class="tool-tag">Identity RBAC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DEPI Track -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="tl-header-left">
+                                <div class="tl-logo">
+                                    <img src="assets/images/DEPI.png" alt="DEPI Logo" />
+                                </div>
+                                <h3 class="tl-title">AI &amp; Data Science &mdash; Machine Learning Engineer</h3>
+                            </div>
+                            <span class="tl-date">04/2024 &ndash; 10/2024</span>
+                        </div>
+                        <p class="tl-company">Digital Egypt Pioneers Program (DEPI) &middot; MCIT Egypt &middot; Remote</p>
+                        <ul class="tl-list">
+                            <li>Selected for the Microsoft Machine Learning Engineer job profile track under DEPI.</li>
+                            <li>Built medical diagnostic classification models (Breast Cancer Detection) using Scikit-Learn.</li>
+                            <li>Developed deep Convolutional Neural Networks (CNNs) using TensorFlow for image classification.</li>
+                            <li>Covered data cleaning, feature engineering, and machine learning pipeline optimization.</li>
+                        </ul>
+                        <div class="tl-tags">
+                            <span class="tool-tag">Python</span>
+                            <span class="tool-tag">TensorFlow</span>
+                            <span class="tool-tag">Machine Learning</span>
+                            <span class="tool-tag">CNN</span>
+                            <span class="tool-tag">Data Science</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minia University -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="tl-header-left">
+                                <h3 class="tl-title">Bachelor's Degree in Information Systems</h3>
+                            </div>
+                            <span class="tl-date">10/2022 &ndash; 06/2026</span>
+                        </div>
+                        <p class="tl-company">Minia University &middot; Faculty of Computers and Information</p>
+                        <ul class="tl-list">
+                            <li>Studied core computer science principles: Object-Oriented Programming (OOP), Data Structures, and Algorithms.</li>
+                            <li>Specialized in Information Systems, relational database design, normalization, and systems analysis.</li>
+                            <li>Solid grounding in Software Engineering lifecycles, database management systems (DBMS), and security.</li>
+                        </ul>
+                        <div class="tl-tags">
+                            <span class="tool-tag">Information Systems</span>
+                            <span class="tool-tag">Computer Science</span>
+                            <span class="tool-tag">Database Design</span>
+                            <span class="tool-tag">Software Engineering</span>
+                            <span class="tool-tag">OOP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="section section-alt" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">05 &mdash; Services</span>
+                <h2 class="section-title">What I <span class="highlight">Offer</span></h2>
+                <p class="section-sub">End-to-end development solutions tailored to bring your vision to life.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" width="28" height="28">
+                            <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5" />
+                            <line x1="8" y1="21" x2="16" y2="21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            <line x1="12" y1="17" x2="12" y2="21" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Full-Stack Web Development</h3>
+                    <p class="service-desc">End-to-end web applications built with ASP.NET Core MVC &amp; Web API — integrated with SQL Server and modern, responsive frontend.</p>
+                    <ul class="service-features">
+                        <li>ASP.NET Core 8 MVC &amp; Web API</li>
+                        <li>Clean 3-tier enterprise structure</li>
+                        <li>High performance &amp; scalability</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" width="28" height="28">
+                            <path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            <circle cx="20" cy="18" r="2.5" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">RESTful API Engineering</h3>
+                    <p class="service-desc">Scalable, secure RESTful APIs documented with Swagger and tested with Postman — optimized for high throughput and reliable consumption.</p>
+                    <ul class="service-features">
+                        <li>RESTful Web API endpoints</li>
+                        <li>Swagger/OpenAPI interactive docs</li>
+                        <li>Postman testing &amp; validation</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Database Architecture &amp; SQL</h3>
+                    <p class="service-desc">Relational database design, normalization, stored procedures, indexing, and Entity Framework Core migrations with SQL Server.</p>
+                    <ul class="service-features">
+                        <li>SQL Server normalization</li>
+                        <li>EF Core Code-First migrations</li>
+                        <li>High-speed LINQ query tuning</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" width="28" height="28">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                            <path d="M2 17l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                            <path d="M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">3-Tier &amp; Clean Architecture</h3>
+                    <p class="service-desc">Enterprise software architecture dividing systems into Presentation (PL), Business Logic (BLL), and Data Access (DAL) layers.</p>
+                    <ul class="service-features">
+                        <li>Repository &amp; Unit of Work patterns</li>
+                        <li>Separation of concerns &amp; SOLID</li>
+                        <li>Maintainable &amp; testable codebase</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" width="28" height="28">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                            <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Auth &amp; RBAC Security</h3>
+                    <p class="service-desc">Secure authentication and authorization using ASP.NET Core Identity with Role-Based Access Control and lockout protection.</p>
+                    <ul class="service-features">
+                        <li>ASP.NET Core Identity &amp; RBAC</li>
+                        <li>Lockout protection &amp; hashing</li>
+                        <li>Session handling &amp; authorization</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" width="28" height="28">
+                            <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5" />
+                            <circle cx="8.5" cy="8.5" r="1.5" fill="currentColor" />
+                            <path d="M21 15l-5-5L5 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Front-End &amp; UI Integration</h3>
+                    <p class="service-desc">Modern, clean, mobile-first responsive web interfaces crafted using Bootstrap 5, HTML5, CSS3, JavaScript, and jQuery.</p>
+                    <ul class="service-features">
+                        <li>Responsive Bootstrap 5 layouts</li>
+                        <li>JavaScript (ES6) &amp; jQuery</li>
+                        <li>Cross-browser compatibility</li>
+                    </ul>
+                </div>
+
+                <!-- Pricing CTA -->
+                <div class="services-cta-wrap reveal">
+                    <a href="pricing.html" class="btn btn-primary btn-lg">View Detailed Pricing &amp; Plans</a>
+                </div>
+            </div>
+    </section>
+
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">07 &mdash; Testimonials</span>
+                <h2 class="section-title">What <span class="highlight">Clients Say</span></h2>
+                <p class="section-sub">Real feedback from people I've worked with on various project tracks.</p>
+            </div>
+
+            <div class="testimonials-container reveal">
+                <div class="testimonial-glow"></div>
+
+                <div class="testimonials-viewport">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <!-- Cards injected here via practes.js -->
+                    </div>
+                </div>
+
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev" id="prevReview" aria-label="Previous review">
+                        <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+                            <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="carousel-dots-v2" id="carouselDots"></div>
+                    <button class="carousel-btn next" id="nextReview" aria-label="Next review">
+                        <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+                            <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">08 &mdash; Contact</span>
+                <h2 class="section-title">Let's <span class="highlight">Work Together</span></h2>
+                <p class="section-sub">Have a project in mind? I'd love to hear about it. Let's talk!</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Left: Info -->
+                <div class="contact-info reveal">
+                    <a href="mailto:adlykhalil417@gmail.com" class="contact-card contact-card-link">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" width="24" height="24">
+                                <path
+                                    d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                                    fill="#a78bfa" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="contact-label">Email</p>
+                            <span class="contact-value">adlykhalil417@gmail.com</span>
+                        </div>
+                    </a>
+
+                    <a href="tel:01212878573" class="contact-card contact-card-link">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" width="24" height="24">
+                                <path
+                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                                    fill="#a78bfa" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="contact-label">Phone / WhatsApp</p>
+                            <span class="contact-value">01212878573</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" width="24" height="24">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                                    fill="#a78bfa" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="contact-label">Location</p>
+                            <span class="contact-value">Cairo, Egypt (Open to Remote / On-Site)</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/adlykhalil417-design" class="social-btn" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                            GitHub
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1ISUTRIvCSHEhjOg9hgv-V1Hq9qIJYB7W" class="social-btn" target="_blank"
+                            rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="8" r="6" />
+                                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                            </svg>
+                            Certificates
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <form class="contact-form reveal" id="contactForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <svg viewBox="0 0 24 24" fill="none" width="16" height="16">
+                            <path d="M2 21l21-9L2 3v7l15 2-15 2v7z" fill="white" />
+                        </svg>
+                        Send Message
+                    </button>
+                    <p class="form-success" id="formSuccess">✓ Message sent! I'll get back to you soon.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-bracket">&lt;</span>AL<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-copy">&copy; 2026 Adly Khalil Ibrahim Lawendy &mdash; Crafted with &hearts; &amp; ASP.NET Core passion.</p>
+                <a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== PROJECT DETAIL MODAL ========== -->
+    <div class="project-modal-overlay" id="projectModal">
+        <div class="project-modal">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image-side">
+                    <div class="modal-image-wrap">
+                        <img src="" alt="" id="modalImage" class="modal-img" />
+                        <button class="gallery-nav prev" id="galleryPrev" aria-label="Previous image">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+                        <button class="gallery-nav next" id="galleryNext" aria-label="Next image">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal-thumbnails" id="modalThumbnails">
+
+                        <!-- Thumbnails will be injected here via JS -->
+                    </div>
+                </div>
+                <!-- Right: Details -->
+                <div class="modal-detail-side">
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <p class="modal-category" id="modalCategory"></p>
+
+                    <h4 class="modal-section-label">DESCRIPTION</h4>
+                    <p class="modal-description" id="modalDesc"></p>
+
+                    <h4 class="modal-section-label">KEY FEATURES</h4>
+                    <ul class="modal-features" id="modalFeatures"></ul>
+
+                    <h4 class="modal-section-label">TECHNOLOGIES</h4>
+                    <div class="modal-tech-tags" id="modalTech"></div>
+
+                    <a href="#" class="modal-source-btn" id="modalGithub" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                        </svg>
+                        Source Code
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="practes.js"></script>
+</body>
+
+</html>
